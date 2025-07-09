@@ -1,9 +1,10 @@
 // Copyright (c) 2021 The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_INTERFACES_IPC_H
-#define BITCOIN_INTERFACES_IPC_H
+#ifndef QUANTA_INTERFACES_IPC_H
+#define QUANTA_INTERFACES_IPC_H
 
 #include <functional>
 #include <memory>
@@ -91,4 +92,4 @@ protected:
 std::unique_ptr<Ipc> MakeIpc(const char* exe_name, const char* process_argv0, Init& init);
 } // namespace interfaces
 
-#endif // BITCOIN_INTERFACES_IPC_H
+#endif // QUANTA_INTERFACES_IPC_H

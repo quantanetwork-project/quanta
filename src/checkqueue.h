@@ -1,9 +1,10 @@
 // Copyright (c) 2012-2022 The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_CHECKQUEUE_H
-#define BITCOIN_CHECKQUEUE_H
+#ifndef QUANTA_CHECKQUEUE_H
+#define QUANTA_CHECKQUEUE_H
 
 #include <logging.h>
 #include <sync.h>
@@ -237,4 +238,4 @@ public:
     }
 };
 
-#endif // BITCOIN_CHECKQUEUE_H
+#endif // QUANTA_CHECKQUEUE_H

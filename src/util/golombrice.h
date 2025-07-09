@@ -1,9 +1,10 @@
 // Copyright (c) 2018-2022 The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_UTIL_GOLOMBRICE_H
-#define BITCOIN_UTIL_GOLOMBRICE_H
+#ifndef QUANTA_UTIL_GOLOMBRICE_H
+#define QUANTA_UTIL_GOLOMBRICE_H
 
 #include <util/fastrange.h>
 
@@ -42,4 +43,4 @@ uint64_t GolombRiceDecode(BitStreamReader<IStream>& bitreader, uint8_t P)
     return (q << P) + r;
 }
 
-#endif // BITCOIN_UTIL_GOLOMBRICE_H
+#endif // QUANTA_UTIL_GOLOMBRICE_H

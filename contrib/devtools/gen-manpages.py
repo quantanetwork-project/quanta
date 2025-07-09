@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # Copyright (c) 2022 The Bitcoin Core developers
+# Copyright (c) 2025 Takeshi Nakamoto
 # Distributed under the MIT software license, see the accompanying
 # file COPYING or http://www.opensource.org/licenses/mit-license.php.
 import os
@@ -9,12 +10,12 @@ import tempfile
 import argparse
 
 BINARIES = [
-'bin/bitcoind',
-'bin/bitcoin-cli',
-'bin/bitcoin-tx',
-'bin/bitcoin-wallet',
-'bin/bitcoin-util',
-'bin/bitcoin-qt',
+'bin/quantad',
+'bin/quanta-cli',
+'bin/quanta-tx',
+'bin/quanta-wallet',
+'bin/quanta-util',
+'bin/quanta-qt',
 ]
 
 parser = argparse.ArgumentParser(

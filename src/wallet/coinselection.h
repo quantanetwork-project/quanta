@@ -1,9 +1,10 @@
 // Copyright (c) 2017-2022 The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_WALLET_COINSELECTION_H
-#define BITCOIN_WALLET_COINSELECTION_H
+#ifndef QUANTA_WALLET_COINSELECTION_H
+#define QUANTA_WALLET_COINSELECTION_H
 
 #include <consensus/amount.h>
 #include <consensus/consensus.h>
@@ -297,8 +298,8 @@ typedef std::map<CoinEligibilityFilter, OutputGroupTypeMap> FilteredOutputGroups
 /** Choose a random change target for each transaction to make it harder to fingerprint the Core
  * wallet based on the change output values of transactions it creates.
  * Change target covers at least change fees and adds a random value on top of it.
- * The random value is between 50ksat and min(2 * payment_value, 1milsat)
- * When payment_value <= 25ksat, the value is just 50ksat.
+ * The random value is between 50ktak and min(2 * payment_value, 1miltak)
+ * When payment_value <= 25ktak, the value is just 50ktak.
  *
  * Making change amounts similar to the payment value may help disguise which output(s) are payments
  * are which ones are change. Using double the payment value may increase the number of inputs
@@ -465,4 +466,4 @@ util::Result<SelectionResult> KnapsackSolver(std::vector<OutputGroup>& groups, c
                                              CAmount change_target, FastRandomContext& rng, int max_selection_weight);
 } // namespace wallet
 
-#endif // BITCOIN_WALLET_COINSELECTION_H
+#endif // QUANTA_WALLET_COINSELECTION_H

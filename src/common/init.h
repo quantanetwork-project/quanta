@@ -1,9 +1,10 @@
 // Copyright (c) 2023 The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_COMMON_INIT_H
-#define BITCOIN_COMMON_INIT_H
+#ifndef QUANTA_COMMON_INIT_H
+#define QUANTA_COMMON_INIT_H
 
 #include <util/translation.h>
 
@@ -36,4 +37,4 @@ using SettingsAbortFn = std::function<bool(const bilingual_str& message, const s
 std::optional<ConfigError> InitConfig(ArgsManager& args, SettingsAbortFn settings_abort_fn = nullptr);
 } // namespace common
 
-#endif // BITCOIN_COMMON_INIT_H
+#endif // QUANTA_COMMON_INIT_H

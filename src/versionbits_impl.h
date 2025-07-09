@@ -1,9 +1,10 @@
 // Copyright (c) 2016-2022 The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_VERSIONBITS_IMPL_H
-#define BITCOIN_VERSIONBITS_IMPL_H
+#ifndef QUANTA_VERSIONBITS_IMPL_H
+#define QUANTA_VERSIONBITS_IMPL_H
 
 #include <chain.h>
 #include <sync.h>
@@ -82,4 +83,4 @@ public:
     }
 };
 
-#endif // BITCOIN_VERSIONBITS_IMPL_H
+#endif // QUANTA_VERSIONBITS_IMPL_H

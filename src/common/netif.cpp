@@ -1,8 +1,9 @@
 // Copyright (c) 2024 The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or https://www.opensource.org/licenses/mit-license.php.
 
-#include <bitcoin-build-config.h> // IWYU pragma: keep
+#include <quanta-build-config.h> // IWYU pragma: keep
 
 #include <common/netif.h>
 

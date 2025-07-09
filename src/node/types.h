@@ -1,4 +1,5 @@
 // Copyright (c) 2010-2021 The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
@@ -10,8 +11,8 @@
 //! dependencies. More complicated types should be defined in dedicated header
 //! files.
 
-#ifndef BITCOIN_NODE_TYPES_H
-#define BITCOIN_NODE_TYPES_H
+#ifndef QUANTA_NODE_TYPES_H
+#define QUANTA_NODE_TYPES_H
 
 #include <consensus/amount.h>
 #include <cstddef>
@@ -74,7 +75,7 @@ struct BlockWaitOptions {
 
     /**
      * The wait method will not return a new template unless it has fees at
-     * least fee_threshold sats higher than the current template, or unless
+     * least fee_threshold taks higher than the current template, or unless
      * the chain tip changes and the previous template is no longer valid.
      *
      * A caller may not be interested in templates with higher fees, and
@@ -99,4 +100,4 @@ struct BlockCheckOptions {
 };
 } // namespace node
 
-#endif // BITCOIN_NODE_TYPES_H
+#endif // QUANTA_NODE_TYPES_H

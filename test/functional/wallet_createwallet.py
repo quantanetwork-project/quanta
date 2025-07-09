@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 # Copyright (c) 2018-2022 The Bitcoin Core developers
+# Copyright (c) 2025 Takeshi Nakamoto
 # Distributed under the MIT software license, see the accompanying
 # file COPYING or http://www.opensource.org/licenses/mit-license.php.
 """Test createwallet arguments.
 """
 
 from test_framework.descriptors import descsum_create
-from test_framework.test_framework import BitcoinTestFramework
+from test_framework.test_framework import QuantaTestFramework
 from test_framework.util import (
     assert_equal,
     assert_raises_rpc_error,
@@ -18,7 +19,7 @@ from test_framework.wallet_util import generate_keypair, WalletUnlock
 EMPTY_PASSPHRASE_MSG = "Empty string given as passphrase, wallet will not be encrypted."
 
 
-class CreateWalletTest(BitcoinTestFramework):
+class CreateWalletTest(QuantaTestFramework):
     def set_test_params(self):
         self.num_nodes = 1
 

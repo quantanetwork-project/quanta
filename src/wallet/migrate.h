@@ -1,9 +1,10 @@
 // Copyright (c) 2021-present The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_WALLET_MIGRATE_H
-#define BITCOIN_WALLET_MIGRATE_H
+#ifndef QUANTA_WALLET_MIGRATE_H
+#define QUANTA_WALLET_MIGRATE_H
 
 #include <wallet/db.h>
 
@@ -106,4 +107,4 @@ public:
 std::unique_ptr<BerkeleyRODatabase> MakeBerkeleyRODatabase(const fs::path& path, const DatabaseOptions& options, DatabaseStatus& status, bilingual_str& error);
 } // namespace wallet
 
-#endif // BITCOIN_WALLET_MIGRATE_H
+#endif // QUANTA_WALLET_MIGRATE_H

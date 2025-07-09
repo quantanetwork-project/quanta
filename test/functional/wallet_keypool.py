@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # Copyright (c) 2014-2022 The Bitcoin Core developers
+# Copyright (c) 2025 Takeshi Nakamoto
 # Distributed under the MIT software license, see the accompanying
 # file COPYING or http://www.opensource.org/licenses/mit-license.php.
 """Test the wallet keypool and interaction with wallet encryption/locking."""
@@ -7,7 +8,7 @@
 import time
 from decimal import Decimal
 
-from test_framework.test_framework import BitcoinTestFramework
+from test_framework.test_framework import QuantaTestFramework
 from test_framework.util import (
     assert_equal,
     assert_not_equal,
@@ -15,7 +16,7 @@ from test_framework.util import (
 )
 from test_framework.wallet_util import WalletUnlock
 
-class KeyPoolTest(BitcoinTestFramework):
+class KeyPoolTest(QuantaTestFramework):
     def set_test_params(self):
         self.num_nodes = 1
 
@@ -159,15 +160,15 @@ class KeyPoolTest(BitcoinTestFramework):
         self.generate(nodes[0], 1)
         destination = addr.pop()
 
-        # Using a fee rate (10 sat / byte) well above the minimum relay rate
-        # creating a 5,000 sat transaction with change should not be possible
+        # Using a fee rate (10 tak / byte) well above the minimum relay rate
+        # creating a 5,000 tak transaction with change should not be possible
         assert_raises_rpc_error(-4, "Transaction needs a change address, but we can't generate it.", w2.walletcreatefundedpsbt, inputs=[], outputs=[{addr.pop(): 0.00005000}], subtractFeeFromOutputs=[0], feeRate=0.00010)
 
-        # creating a 10,000 sat transaction without change, with a manual input, should still be possible
+        # creating a 10,000 tak transaction without change, with a manual input, should still be possible
         res = w2.walletcreatefundedpsbt(inputs=w2.listunspent(), outputs=[{destination: 0.00010000}], subtractFeeFromOutputs=[0], feeRate=0.00010)
         assert_equal("psbt" in res, True)
 
-        # creating a 10,000 sat transaction without change should still be possible
+        # creating a 10,000 tak transaction without change should still be possible
         res = w2.walletcreatefundedpsbt(inputs=[], outputs=[{destination: 0.00010000}], subtractFeeFromOutputs=[0], feeRate=0.00010)
         assert_equal("psbt" in res, True)
         # should work without subtractFeeFromOutputs if the exact fee is subtracted from the amount
@@ -183,7 +184,7 @@ class KeyPoolTest(BitcoinTestFramework):
         assert_equal("psbt" in res, True)
         assert_equal(res["fee"], Decimal("0.00009706"))
 
-        # creating a 10,000 sat transaction with a manual change address should be possible
+        # creating a 10,000 tak transaction with a manual change address should be possible
         res = w2.walletcreatefundedpsbt(inputs=[], outputs=[{destination: 0.00010000}], subtractFeeFromOutputs=[0], feeRate=0.00010, changeAddress=addr.pop())
         assert_equal("psbt" in res, True)
 

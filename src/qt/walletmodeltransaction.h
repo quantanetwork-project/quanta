@@ -1,9 +1,10 @@
 // Copyright (c) 2011-2021 The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_QT_WALLETMODELTRANSACTION_H
-#define BITCOIN_QT_WALLETMODELTRANSACTION_H
+#ifndef QUANTA_QT_WALLETMODELTRANSACTION_H
+#define QUANTA_QT_WALLETMODELTRANSACTION_H
 
 #include <primitives/transaction.h>
 #include <qt/sendcoinsrecipient.h>
@@ -44,4 +45,4 @@ private:
     CAmount fee{0};
 };
 
-#endif // BITCOIN_QT_WALLETMODELTRANSACTION_H
+#endif // QUANTA_QT_WALLETMODELTRANSACTION_H

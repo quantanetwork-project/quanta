@@ -1,4 +1,5 @@
 // Copyright (c) The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
@@ -11,8 +12,8 @@
 
 #include <util/feefrac.h>
 
-#ifndef BITCOIN_TXGRAPH_H
-#define BITCOIN_TXGRAPH_H
+#ifndef QUANTA_TXGRAPH_H
+#define QUANTA_TXGRAPH_H
 
 static constexpr unsigned MAX_CLUSTER_COUNT_LIMIT{64};
 
@@ -244,4 +245,4 @@ public:
  *  number cannot exceed MAX_CLUSTER_COUNT_LIMIT. */
 std::unique_ptr<TxGraph> MakeTxGraph(unsigned max_cluster_count) noexcept;
 
-#endif // BITCOIN_TXGRAPH_H
+#endif // QUANTA_TXGRAPH_H

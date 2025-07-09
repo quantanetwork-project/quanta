@@ -1,9 +1,10 @@
 // Copyright (c) The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_UTIL_VECDEQUE_H
-#define BITCOIN_UTIL_VECDEQUE_H
+#ifndef QUANTA_UTIL_VECDEQUE_H
+#define QUANTA_UTIL_VECDEQUE_H
 
 #include <util/check.h>
 
@@ -314,4 +315,4 @@ public:
     size_t capacity() const noexcept { return m_capacity; }
 };
 
-#endif // BITCOIN_UTIL_VECDEQUE_H
+#endif // QUANTA_UTIL_VECDEQUE_H

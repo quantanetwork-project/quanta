@@ -1,9 +1,10 @@
 // Copyright (c) 2022-present The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_HEADERSSYNC_H
-#define BITCOIN_HEADERSSYNC_H
+#ifndef QUANTA_HEADERSSYNC_H
+#define QUANTA_HEADERSSYNC_H
 
 #include <arith_uint256.h>
 #include <chain.h>
@@ -275,4 +276,4 @@ private:
     State m_download_state{State::PRESYNC};
 };
 
-#endif // BITCOIN_HEADERSSYNC_H
+#endif // QUANTA_HEADERSSYNC_H

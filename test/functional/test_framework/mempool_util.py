@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # Copyright (c) 2024 The Bitcoin Core developers
+# Copyright (c) 2025 Takeshi Nakamoto
 # Distributed under the MIT software license, see the accompanying
 # file COPYING or http://www.opensource.org/licenses/mit-license.php.
 """Helpful routines for mempool testing."""
@@ -42,7 +43,7 @@ def fill_mempool(test_framework, node, *, tx_sync_fun=None):
 
     Allows for simpler testing of scenarios with floating mempoolminfee > minrelay
     Requires -maxmempool=5 and assumes -minrelaytxfee
-    is 1 sat/vbyte.
+    is 1 tak/vbyte.
     To avoid unintentional tx dependencies, the mempool filling txs are created with a
     tagged ephemeral miniwallet instance.
     """
@@ -78,7 +79,7 @@ def fill_mempool(test_framework, node, *, tx_sync_fun=None):
         del confirmed_utxos[:tx_batch_size]
 
     # Increase the tx fee rate to give the subsequent transactions a higher priority in the mempool
-    # The tx has an approx. vsize of 65k, i.e. multiplying the previous fee rate (in sats/kvB)
+    # The tx has an approx. vsize of 65k, i.e. multiplying the previous fee rate (in taks/kvB)
     # by 130 should result in a fee that corresponds to 2x of that fee rate
     base_fee = relayfee * 130
     batch_fees = [(i + 1) * base_fee for i in range(num_of_batches)]

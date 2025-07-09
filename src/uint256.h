@@ -1,10 +1,11 @@
 // Copyright (c) 2009-2010 Satoshi Nakamoto
+// Copyright (c) 2025 Takeshi Nakamoto
 // Copyright (c) 2009-present The Bitcoin Core developers
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_UINT256_H
-#define BITCOIN_UINT256_H
+#ifndef QUANTA_UINT256_H
+#define QUANTA_UINT256_H
 
 #include <crypto/common.h>
 #include <span.h>
@@ -205,4 +206,4 @@ public:
     static const uint256 ONE;
 };
 
-#endif // BITCOIN_UINT256_H
+#endif // QUANTA_UINT256_H

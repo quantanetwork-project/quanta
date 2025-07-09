@@ -1,9 +1,10 @@
 // Copyright (c) 2017-present The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_CONSENSUS_TX_VERIFY_H
-#define BITCOIN_CONSENSUS_TX_VERIFY_H
+#ifndef QUANTA_CONSENSUS_TX_VERIFY_H
+#define QUANTA_CONSENSUS_TX_VERIFY_H
 
 #include <consensus/amount.h>
 
@@ -75,4 +76,4 @@ bool EvaluateSequenceLocks(const CBlockIndex& block, std::pair<int, int64_t> loc
  */
 bool SequenceLocks(const CTransaction &tx, int flags, std::vector<int>& prevHeights, const CBlockIndex& block);
 
-#endif // BITCOIN_CONSENSUS_TX_VERIFY_H
+#endif // QUANTA_CONSENSUS_TX_VERIFY_H

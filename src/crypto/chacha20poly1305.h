@@ -1,9 +1,10 @@
 // Copyright (c) 2023-present The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_CRYPTO_CHACHA20POLY1305_H
-#define BITCOIN_CRYPTO_CHACHA20POLY1305_H
+#ifndef QUANTA_CRYPTO_CHACHA20POLY1305_H
+#define QUANTA_CRYPTO_CHACHA20POLY1305_H
 
 #include <cstddef>
 #include <cstdint>
@@ -145,4 +146,4 @@ public:
     bool Decrypt(std::span<const std::byte> cipher, std::span<const std::byte> aad, std::span<std::byte> plain1, std::span<std::byte> plain2) noexcept;
 };
 
-#endif // BITCOIN_CRYPTO_CHACHA20POLY1305_H
+#endif // QUANTA_CRYPTO_CHACHA20POLY1305_H

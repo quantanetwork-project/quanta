@@ -1,9 +1,10 @@
 // Copyright (c) 2023 The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_NODE_KERNEL_NOTIFICATIONS_H
-#define BITCOIN_NODE_KERNEL_NOTIFICATIONS_H
+#ifndef QUANTA_NODE_KERNEL_NOTIFICATIONS_H
+#define QUANTA_NODE_KERNEL_NOTIFICATIONS_H
 
 #include <kernel/notifications_interface.h>
 
@@ -73,4 +74,4 @@ void ReadNotificationArgs(const ArgsManager& args, KernelNotifications& notifica
 
 } // namespace node
 
-#endif // BITCOIN_NODE_KERNEL_NOTIFICATIONS_H
+#endif // QUANTA_NODE_KERNEL_NOTIFICATIONS_H

@@ -1,10 +1,11 @@
 // Copyright (c) 2009-2010 Satoshi Nakamoto
+// Copyright (c) 2025 Takeshi Nakamoto
 // Copyright (c) 2009-2021 The Bitcoin Core developers
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_WALLET_LOAD_H
-#define BITCOIN_WALLET_LOAD_H
+#ifndef QUANTA_WALLET_LOAD_H
+#define QUANTA_WALLET_LOAD_H
 
 #include <string>
 #include <vector>
@@ -31,4 +32,4 @@ void StartWallets(WalletContext& context);
 void UnloadWallets(WalletContext& context);
 } // namespace wallet
 
-#endif // BITCOIN_WALLET_LOAD_H
+#endif // QUANTA_WALLET_LOAD_H

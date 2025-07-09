@@ -1,9 +1,10 @@
 // Copyright (c) 2009-present The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_NETBASE_H
-#define BITCOIN_NETBASE_H
+#ifndef QUANTA_NETBASE_H
+#define QUANTA_NETBASE_H
 
 #include <compat/compat.h>
 #include <netaddress.h>
@@ -351,4 +352,4 @@ bool IsBadPort(uint16_t port);
  */
 CService MaybeFlipIPv6toCJDNS(const CService& service);
 
-#endif // BITCOIN_NETBASE_H
+#endif // QUANTA_NETBASE_H

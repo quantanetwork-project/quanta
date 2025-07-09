@@ -1,8 +1,9 @@
 // Copyright 2016 Wladimir J. van der Laan
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or https://opensource.org/licenses/mit-license.php.
-#ifndef BITCOIN_UNIVALUE_INCLUDE_UNIVALUE_UTFFILTER_H
-#define BITCOIN_UNIVALUE_INCLUDE_UNIVALUE_UTFFILTER_H
+#ifndef QUANTA_UNIVALUE_INCLUDE_UNIVALUE_UTFFILTER_H
+#define QUANTA_UNIVALUE_INCLUDE_UNIVALUE_UTFFILTER_H
 
 #include <string>
 
@@ -116,4 +117,4 @@ private:
     }
 };
 
-#endif // BITCOIN_UNIVALUE_INCLUDE_UNIVALUE_UTFFILTER_H
+#endif // QUANTA_UNIVALUE_INCLUDE_UNIVALUE_UTFFILTER_H

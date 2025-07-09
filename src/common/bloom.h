@@ -1,9 +1,10 @@
 // Copyright (c) 2012-present The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_COMMON_BLOOM_H
-#define BITCOIN_COMMON_BLOOM_H
+#ifndef QUANTA_COMMON_BLOOM_H
+#define QUANTA_COMMON_BLOOM_H
 
 #include <serialize.h>
 #include <span.h>
@@ -124,4 +125,4 @@ private:
     int nHashFuncs;
 };
 
-#endif // BITCOIN_COMMON_BLOOM_H
+#endif // QUANTA_COMMON_BLOOM_H

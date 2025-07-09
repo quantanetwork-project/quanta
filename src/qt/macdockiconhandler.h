@@ -1,9 +1,10 @@
 // Copyright (c) 2011-2018 The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_QT_MACDOCKICONHANDLER_H
-#define BITCOIN_QT_MACDOCKICONHANDLER_H
+#ifndef QUANTA_QT_MACDOCKICONHANDLER_H
+#define QUANTA_QT_MACDOCKICONHANDLER_H
 
 #include <QObject>
 
@@ -24,4 +25,4 @@ private:
     MacDockIconHandler();
 };
 
-#endif // BITCOIN_QT_MACDOCKICONHANDLER_H
+#endif // QUANTA_QT_MACDOCKICONHANDLER_H

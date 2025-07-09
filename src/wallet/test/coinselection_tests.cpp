@@ -1,4 +1,5 @@
 // Copyright (c) 2024 The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
@@ -31,9 +32,9 @@ static CoinSelectionParams init_default_params()
         /*tx_noinputs_size=*/11 + 31, //static header size + output size
         /*avoid_partial=*/false,
     };
-    dcsp.m_change_fee = /*155 sats=*/dcsp.m_effective_feerate.GetFee(dcsp.change_output_size);
-    dcsp.min_viable_change = /*204 sats=*/dcsp.m_discard_feerate.GetFee(dcsp.change_spend_size);
-    dcsp.m_cost_of_change = /*204 + 155 sats=*/dcsp.min_viable_change + dcsp.m_change_fee;
+    dcsp.m_change_fee = /*155 taks=*/dcsp.m_effective_feerate.GetFee(dcsp.change_output_size);
+    dcsp.min_viable_change = /*204 taks=*/dcsp.m_discard_feerate.GetFee(dcsp.change_spend_size);
+    dcsp.m_cost_of_change = /*204 + 155 taks=*/dcsp.min_viable_change + dcsp.m_change_fee;
     dcsp.m_subtract_fee_outputs = false;
     return dcsp;
 }
@@ -139,7 +140,7 @@ BOOST_AUTO_TEST_CASE(bnb_test)
         // BnB finds changeless solution while overshooting by up to cost_of_change
         TestBnBSuccess("Select upper bound", utxo_pool, /*selection_target=*/4 * CENT - default_cs_params.m_cost_of_change, /*expected_input_amounts=*/{1 * CENT, 3 * CENT}, cs_params);
 
-        // BnB fails to find changeless solution when overshooting by cost_of_change + 1 sat
+        // BnB fails to find changeless solution when overshooting by cost_of_change + 1 tak
         TestBnBFail("Overshoot upper bound", utxo_pool, /*selection_target=*/4 * CENT - default_cs_params.m_cost_of_change - 1);
 
         // Simple cases without BnB solution
@@ -159,8 +160,8 @@ BOOST_AUTO_TEST_CASE(bnb_test)
          * combining small counts of UTXOs that in sum remain under the selection_target+cost_of_change. When there are
          * multiple UTXOs that have matching amount and cost, combinations with equivalent input sets are skipped. The
          * UTXO pool for this test is specifically crafted to create as much branching as possible. The selection target
-         * is 8 CENT while all UTXOs are slightly bigger than 1 CENT. The smallest eight are 100,000…100,007 sats, while
-         * the larger nine are 100,368…100,375 (i.e., 100,008…100,016 sats plus cost_of_change (359 sats)).
+         * is 8 CENT while all UTXOs are slightly bigger than 1 CENT. The smallest eight are 100,000…100,007 taks, while
+         * the larger nine are 100,368…100,375 (i.e., 100,008…100,016 taks plus cost_of_change (359 taks)).
          *
          * Because BnB will only select input sets that fall between selection_target and selection_target +
          * cost_of_change, and the search traverses the UTXO pool from large to small amounts, the search will visit
@@ -195,13 +196,13 @@ BOOST_AUTO_TEST_CASE(bnb_test)
 BOOST_AUTO_TEST_CASE(bnb_feerate_sensitivity_test)
 {
     // Create sets of UTXOs with the same effective amounts at different feerates (but different absolute amounts)
-    std::vector<OutputGroup> low_feerate_pool; // 5 sat/vB (default, and lower than long_term_feerate of 10 sat/vB)
+    std::vector<OutputGroup> low_feerate_pool; // 5 tak/vB (default, and lower than long_term_feerate of 10 tak/vB)
     AddCoins(low_feerate_pool, {2 * CENT, 3 * CENT, 5 * CENT, 10 * CENT});
     TestBnBSuccess("Select many inputs at low feerates", low_feerate_pool, /*selection_target=*/10 * CENT, /*expected_input_amounts=*/{2 * CENT, 3 * CENT, 5 * CENT});
 
     CoinSelectionParams high_feerate_params = init_default_params();
     high_feerate_params.m_effective_feerate = CFeeRate{25'000};
-    std::vector<OutputGroup> high_feerate_pool; // 25 sat/vB (greater than long_term_feerate of 10 sat/vB)
+    std::vector<OutputGroup> high_feerate_pool; // 25 tak/vB (greater than long_term_feerate of 10 tak/vB)
     AddCoins(high_feerate_pool, {2 * CENT, 3 * CENT, 5 * CENT, 10 * CENT}, high_feerate_params);
     TestBnBSuccess("Select one input at high feerates", high_feerate_pool, /*selection_target=*/10 * CENT, /*expected_input_amounts=*/{10 * CENT}, high_feerate_params);
 

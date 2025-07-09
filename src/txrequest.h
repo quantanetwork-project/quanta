@@ -1,9 +1,10 @@
 // Copyright (c) 2020-present The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_TXREQUEST_H
-#define BITCOIN_TXREQUEST_H
+#ifndef QUANTA_TXREQUEST_H
+#define QUANTA_TXREQUEST_H
 
 #include <primitives/transaction.h>
 #include <net.h>
@@ -216,4 +217,4 @@ public:
     void PostGetRequestableSanityCheck(std::chrono::microseconds now) const;
 };
 
-#endif // BITCOIN_TXREQUEST_H
+#endif // QUANTA_TXREQUEST_H

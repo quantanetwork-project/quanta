@@ -1,9 +1,10 @@
 // Copyright (c) 2022 The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_KERNEL_CHAIN_H
-#define BITCOIN_KERNEL_CHAIN_H
+#ifndef QUANTA_KERNEL_CHAIN_H
+#define QUANTA_KERNEL_CHAIN_H
 
 #include<iostream>
 
@@ -36,4 +37,4 @@ enum class ChainstateRole {
 
 std::ostream& operator<<(std::ostream& os, const ChainstateRole& role);
 
-#endif // BITCOIN_KERNEL_CHAIN_H
+#endif // QUANTA_KERNEL_CHAIN_H

@@ -1,9 +1,10 @@
 // Copyright (c) 2011-2020 The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_QT_QRIMAGEWIDGET_H
-#define BITCOIN_QT_QRIMAGEWIDGET_H
+#ifndef QUANTA_QT_QRIMAGEWIDGET_H
+#define QUANTA_QT_QRIMAGEWIDGET_H
 
 #include <QImage>
 #include <QLabel>
@@ -44,4 +45,4 @@ private:
     QMenu* contextMenu{nullptr};
 };
 
-#endif // BITCOIN_QT_QRIMAGEWIDGET_H
+#endif // QUANTA_QT_QRIMAGEWIDGET_H

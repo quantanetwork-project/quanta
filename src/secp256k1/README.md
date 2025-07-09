@@ -6,7 +6,7 @@ libsecp256k1
 
 High-performance high-assurance C library for digital signatures and other cryptographic primitives on the secp256k1 elliptic curve.
 
-This library is intended to be the highest quality publicly available library for cryptography on the secp256k1 curve. However, the primary focus of its development has been for usage in the Bitcoin system and usage unlike Bitcoin's may be less well tested, verified, or suffer from a less well thought out interface. Correct usage requires some care and consideration that the library is fit for your application's purpose.
+This library is intended to be the highest quality publicly available library for cryptography on the secp256k1 curve. However, the primary focus of its development has been for usage in the Quanta system and usage unlike Quanta's may be less well tested, verified, or suffer from a less well thought out interface. Correct usage requires some care and consideration that the library is fit for your application's purpose.
 
 Features:
 * secp256k1 ECDSA signing/verification and key generation.
@@ -73,17 +73,17 @@ This can be done with the following steps:
 
 1. Obtain the GPG keys listed in [SECURITY.md](./SECURITY.md).
 2. If possible, cross-reference these key IDs with another source controlled by its owner (e.g.
-   social media, personal website). This is to mitigate the unlikely case that incorrect 
+   social media, personal website). This is to mitigate the unlikely case that incorrect
    content is being presented by this repository.
-3. Clone the repository: 
+3. Clone the repository:
     ```
     git clone https://github.com/bitcoin-core/secp256k1
     ```
-4. Check out the latest release tag, e.g. 
+4. Check out the latest release tag, e.g.
     ```
     git checkout v0.6.0
     ```
-5. Use git to verify the GPG signature: 
+5. Use git to verify the GPG signature:
    ```
    % git tag -v v0.6.0 | grep -C 3 'Good signature'
 

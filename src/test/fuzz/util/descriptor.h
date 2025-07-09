@@ -1,9 +1,10 @@
 // Copyright (c) 2023-present The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_TEST_FUZZ_UTIL_DESCRIPTOR_H
-#define BITCOIN_TEST_FUZZ_UTIL_DESCRIPTOR_H
+#ifndef QUANTA_TEST_FUZZ_UTIL_DESCRIPTOR_H
+#define QUANTA_TEST_FUZZ_UTIL_DESCRIPTOR_H
 
 #include <key_io.h>
 #include <util/strencodings.h>
@@ -76,4 +77,4 @@ constexpr int MAX_WRAPPERS{100};
  */
 bool HasTooManyWrappers(const FuzzBufferType& buff, const int max_wrappers = MAX_WRAPPERS);
 
-#endif // BITCOIN_TEST_FUZZ_UTIL_DESCRIPTOR_H
+#endif // QUANTA_TEST_FUZZ_UTIL_DESCRIPTOR_H

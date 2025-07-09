@@ -1,9 +1,10 @@
 // Copyright (c) The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_UTIL_FEEFRAC_H
-#define BITCOIN_UTIL_FEEFRAC_H
+#ifndef QUANTA_UTIL_FEEFRAC_H
+#define QUANTA_UTIL_FEEFRAC_H
 
 #include <span.h>
 #include <util/check.h>
@@ -247,12 +248,12 @@ struct FeePerUnit : public FeeFrac
     }
 };
 
-// FeePerUnit instance for satoshi / vbyte.
+// FeePerUnit instance for takeshi / vbyte.
 struct VSizeTag {};
 using FeePerVSize = FeePerUnit<VSizeTag>;
 
-// FeePerUnit instance for satoshi / WU.
+// FeePerUnit instance for takeshi / WU.
 struct WeightTag {};
 using FeePerWeight = FeePerUnit<WeightTag>;
 
-#endif // BITCOIN_UTIL_FEEFRAC_H
+#endif // QUANTA_UTIL_FEEFRAC_H

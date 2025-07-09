@@ -1,9 +1,10 @@
 // Copyright (c) 2019-2022 The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_COMMON_SETTINGS_H
-#define BITCOIN_COMMON_SETTINGS_H
+#ifndef QUANTA_COMMON_SETTINGS_H
+#define QUANTA_COMMON_SETTINGS_H
 
 #include <util/fs.h>
 
@@ -112,4 +113,4 @@ auto FindKey(Map&& map, Key&& key) -> decltype(&map.at(key))
 
 } // namespace common
 
-#endif // BITCOIN_COMMON_SETTINGS_H
+#endif // QUANTA_COMMON_SETTINGS_H

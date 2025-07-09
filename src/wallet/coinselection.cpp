@@ -1,4 +1,5 @@
 // Copyright (c) 2017-2022 The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
@@ -811,7 +812,7 @@ CAmount GenerateChangeTarget(const CAmount payment_value, const CAmount change_f
     if (payment_value <= CHANGE_LOWER / 2) {
         return change_fee + CHANGE_LOWER;
     } else {
-        // random value between 50ksat and min (payment_value * 2, 1milsat)
+        // random value between 50ktak and min (payment_value * 2, 1miltak)
         const auto upper_bound = std::min(payment_value * 2, CHANGE_UPPER);
         return change_fee + rng.randrange(upper_bound - CHANGE_LOWER) + CHANGE_LOWER;
     }

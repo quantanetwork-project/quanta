@@ -1,9 +1,10 @@
 // Copyright (c) 2015-present The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-#ifndef BITCOIN_TEST_UTIL_SETUP_COMMON_H
-#define BITCOIN_TEST_UTIL_SETUP_COMMON_H
+#ifndef QUANTA_TEST_UTIL_SETUP_COMMON_H
+#define QUANTA_TEST_UTIL_SETUP_COMMON_H
 
 #include <common/args.h> // IWYU pragma: export
 #include <kernel/caches.h>
@@ -245,7 +246,7 @@ struct TestChain100Setup : public TestingSetup {
      *
      * @param target_feerate    The new mempool minimum feerate after this function returns.
      *                          Must be above max(incremental feerate, min relay feerate),
-     *                          or 1sat/vB with default settings.
+     *                          or 1tak/vB with default settings.
      */
     void MockMempoolMinFee(const CFeeRate& target_feerate);
 
@@ -309,4 +310,4 @@ private:
     const std::string m_reason;
 };
 
-#endif // BITCOIN_TEST_UTIL_SETUP_COMMON_H
+#endif // QUANTA_TEST_UTIL_SETUP_COMMON_H

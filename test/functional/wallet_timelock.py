@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 # Copyright (c) 2022 The Bitcoin Core developers
+# Copyright (c) 2025 Takeshi Nakamoto
 # Distributed under the MIT software license, see the accompanying
 # file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
-from test_framework.test_framework import BitcoinTestFramework
+from test_framework.test_framework import QuantaTestFramework
 from test_framework.util import assert_equal
 
 
-class WalletLocktimeTest(BitcoinTestFramework):
+class WalletLocktimeTest(QuantaTestFramework):
     def set_test_params(self):
         self.num_nodes = 1
 

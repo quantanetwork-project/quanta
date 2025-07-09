@@ -1,4 +1,5 @@
 // Copyright (c) 2021-2022 The Bitcoin Core developers
+// Copyright (c) 2025 Takeshi Nakamoto
 // Distributed under the MIT software license, see the accompanying
 // file COPYING or http://www.opensource.org/licenses/mit-license.php.
 
@@ -22,7 +23,7 @@
 
 using namespace util::hex_literals;
 
-// A fee amount that is above 1sat/vB but below 5sat/vB for most transactions created within these
+// A fee amount that is above 1tak/vB but below 5tak/vB for most transactions created within these
 // unit tests.
 static const CAmount low_fee_amt{200};
 
@@ -906,7 +907,7 @@ BOOST_AUTO_TEST_CASE(package_cpfp_tests)
     }
 
     // Just because we allow low-fee parents doesn't mean we allow low-feerate packages.
-    // The mempool minimum feerate is 5sat/vB, but this package just pays 800 satoshis total.
+    // The mempool minimum feerate is 5tak/vB, but this package just pays 800 takeshis total.
     // The child fees would be able to pay for itself, but isn't enough for the entire package.
     Package package_still_too_low;
     const CAmount parent_fee{200};
@@ -956,7 +957,7 @@ BOOST_AUTO_TEST_CASE(package_cpfp_tests)
     // Package feerate includes the modified fees of the transactions.
     // This means a child with its fee delta from prioritisetransaction can pay for a parent.
     m_node.mempool->PrioritiseTransaction(tx_child_cheap->GetHash(), 1 * COIN);
-    // Now that the child's fees have "increased" by 1 BTC, the cheap package should succeed.
+    // Now that the child's fees have "increased" by 1 QNTA, the cheap package should succeed.
     {
         const auto submit_prioritised_package = ProcessNewPackage(m_node.chainman->ActiveChainstate(), *m_node.mempool,
                                                                   package_still_too_low, /*test_accept=*/false, /*client_maxfeerate=*/{});
@@ -1003,7 +1004,7 @@ BOOST_AUTO_TEST_CASE(package_cpfp_tests)
     CTransactionRef tx_child_poor = MakeTransactionRef(mtx_child_poor);
     package_rich_parent.push_back(tx_child_poor);
 
-    // Parent pays 1 BTC and child pays none. The parent should be accepted without the child.
+    // Parent pays 1 QNTA and child pays none. The parent should be accepted without the child.
     {
         BOOST_CHECK_EQUAL(m_node.mempool->size(), expected_pool_size);
         const auto submit_rich_parent = ProcessNewPackage(m_node.chainman->ActiveChainstate(), *m_node.mempool,
@@ -1045,9 +1046,9 @@ BOOST_AUTO_TEST_CASE(package_rbf_tests)
     const CAmount coinbase_value{50 * COIN};
     // Test that de-duplication works. This is not actually package rbf.
     {
-        // 1 parent paying 200sat, 1 child paying 300sat
+        // 1 parent paying 200tak, 1 child paying 300tak
         Package package1;
-        // 1 parent paying 200sat, 1 child paying 500sat
+        // 1 parent paying 200tak, 1 child paying 500tak
         Package package2;
         // Package1 and package2 have the same parent. The children conflict.
         auto mtx_parent = CreateValidMempoolTransaction(/*input_transaction=*/m_coinbase_txns[0], /*input_vout=*/0,
@@ -1119,11 +1120,11 @@ BOOST_AUTO_TEST_CASE(package_rbf_tests)
         // In all packages, the parents conflict with each other
         BOOST_CHECK(tx_parent_1->GetHash() != tx_parent_2->GetHash() && tx_parent_2->GetHash() != tx_parent_3->GetHash());
 
-        // 1 parent paying 200sat, 1 child paying 200sat.
+        // 1 parent paying 200tak, 1 child paying 200tak.
         Package package1{tx_parent_1, tx_child_1};
-        // 1 parent paying 800sat, 1 child paying 200sat.
+        // 1 parent paying 800tak, 1 child paying 200tak.
         Package package2{tx_parent_2, tx_child_2};
-        // 1 parent paying 199sat, 1 child paying 1300sat.
+        // 1 parent paying 199tak, 1 child paying 1300tak.
         Package package3{tx_parent_3, tx_child_3};
 
         const auto submit1 = ProcessNewPackage(m_node.chainman->ActiveChainstate(), *m_node.mempool, package1, false, std::nullopt);
